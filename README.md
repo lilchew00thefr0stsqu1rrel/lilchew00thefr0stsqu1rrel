@@ -25,7 +25,7 @@ Here are some ideas to get you started:
 
 <img alt="Белка Мусик" src="https://raw.githubusercontent.com/lilchew00thefr0stsqu1rrel/lilchew00thefr0stsqu1rrel/refs/heads/main/лилиуо.jpg" width="800" height="600"  title="Белка Мусик">
 
-<img alt="Атрибуты образа" src="https://raw.githubusercontent.com/lilchew00thefr0stsqu1rrel/lilchew00thefr0stsqu1rrel/refs/heads/main/Пула.jpg" width="800" height="600"  title="Атрибуты образа">
+<img alt="Атрибуты образа" src="https://raw.githubusercontent.com/lilchew00thefr0stsqu1rrel/lilchew00thefr0stsqu1rrel/refs/heads/main/Пула_.jpg" width="800" height="600"  title="Атрибуты образа">
 
 - 🌀 Настоящее имя: Зубков Руслан
 - 🔭 Я сейчас работаю над эксплуатационной практикой по 1С.
