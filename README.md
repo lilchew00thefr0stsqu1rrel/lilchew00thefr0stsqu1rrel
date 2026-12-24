@@ -77,11 +77,3 @@ Here are some ideas to get you started:
 
 
 
-
-<img alt="Мочевые дор" src="https://raw.githubusercontent.com/lilchew00thefr0stsqu1rrel/lilchew00thefr0stsqu1rrel/refs/heads/main/СИМВОЛЫ/Галерея%20белки%20и%20кукол/2-18%20Бот%20оставляет%20мочу%20при%20п.jpg" width="256" height="256"  title="Мочевые дорожки - интерактивное поведение белки">
-
-
-
-<img alt="Белка-экспресс" src="https://raw.githubusercontent.com/lilchew00thefr0stsqu1rrel/lilchew00thefr0stsqu1rrel/refs/heads/main/СИМВОЛЫ/Галерея%20белки%20и%20кукол/2-21%20Эталонное%20изображение%20Мусика.png" title="Мочевые дорожки - интерактивное поведение белки">
-
-
