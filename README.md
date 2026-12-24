@@ -75,9 +75,7 @@ Here are some ideas to get you started:
 
 Кареглазая гематитовая белка (точка О).
 
-<img alt="мосири" src="https://raw.githubusercontent.com/lilchew00thefr0stsqu1rrel/lilchew00thefr0stsqu1rrel/refs/heads/main/СИМВОЛЫ/кчб.png" width="640" height="480"  title="Мосик">
 
-<img alt="КЖД" src="https://raw.githubusercontent.com/lilchew00thefr0stsqu1rrel/lilchew00thefr0stsqu1rrel/refs/heads/main/СИМВОЛЫ/Галерея%20белки%20и%20кукол/2-20%20РЖД.jpg" width="384" height="256"  title="Кукольная железная дорога">
 
 
 <img alt="Мочевые дор" src="https://raw.githubusercontent.com/lilchew00thefr0stsqu1rrel/lilchew00thefr0stsqu1rrel/refs/heads/main/СИМВОЛЫ/Галерея%20белки%20и%20кукол/2-18%20Бот%20оставляет%20мочу%20при%20п.jpg" width="256" height="256"  title="Мочевые дорожки - интерактивное поведение белки">
