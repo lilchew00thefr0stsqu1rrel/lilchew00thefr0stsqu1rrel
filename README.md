@@ -57,7 +57,7 @@ Here are some ideas to get you started:
   
 <img alt="Унитазик" src="https://raw.githubusercontent.com/lilchew00thefr0stsqu1rrel/lilchew00thefr0stsqu1rrel/refs/heads/main/СИМВОЛЫ/2-14%20Эмблема%20группы%20Дискотека%20Унитазик%20пиксельная.png" width="128" height="128"  title="Унитазик">
   
-
+<img alt="Мо" src="https://i.pinimg.com/originals/21/94/ea/2194eab31b9cc42f51a27cdfe8199cfe.jpg?nii=t" width="10%" height="10%"  title="Методы Мусика">
 
 # Портфолио
 * [О выдрах и лемурах (Gentianose Real Dolls)]( https://github.com/lilchew00thefr0stsqu1rrel/GentianoseRealDolls ) 🦦 (Величайший шедевр из своих. Там Вам предстоит бегать и сражаться, управляя лемурами и выдрами, путешествовать по Куклии - стране на планете Цифра, защищая её от прихода интегральных людей)
