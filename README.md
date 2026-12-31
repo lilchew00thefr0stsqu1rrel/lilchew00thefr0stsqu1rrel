@@ -46,7 +46,7 @@ Here are some ideas to get you started:
 
 <img alt="Методы" src="https://raw.githubusercontent.com/lilchew00thefr0stsqu1rrel/lilchew00thefr0stsqu1rrel/refs/heads/main/моню1.png" width="384" height="512"  title="Методы Мусика">
 
-  О Мусике с 29 XII 2026, 16:00 ЕКБ на Цифре говорят: "Его преосвященство Мусик".
+  О Мусике с 1 января 2027 на Цифре говорят: "Его преосвященство Мусик".
 
   Быть лемуроногим стражем = быть кем-то вроде яснапати.
   
