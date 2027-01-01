@@ -44,7 +44,7 @@ Here are some ideas to get you started:
 - 🗡Оружие: древковое (Коса сингулярности)
 - 🎵 Основатель музыкальной группы "Дискотека Унитазик". Её другой участник - Onmie.
 
-<img alt="Методы" src="https://raw.githubusercontent.com/lilchew00thefr0stsqu1rrel/lilchew00thefr0stsqu1rrel/refs/heads/main/Моню.png" width="384" height="512"  title="Методы Мусика">
+<img alt="Методы" src="https://raw.githubusercontent.com/lilchew00thefr0stsqu1rrel/lilchew00thefr0stsqu1rrel/refs/heads/main/Моню.png" width="768" height="1024"  title="Методы Мусика">
 
   О Мусике с 1 января 2027 на Цифре говорят: "Его преосвященство Мусик".
 
